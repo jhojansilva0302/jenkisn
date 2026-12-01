@@ -1,3 +1,9 @@
+"""
+Modulo de Modelo de Datos (models.py)
+Define esquemas de Pydantic y adaptadores para ObjectId de MongoDB.
+Nueva modificacion.
+"""
+
 from django.db import models
 
 
