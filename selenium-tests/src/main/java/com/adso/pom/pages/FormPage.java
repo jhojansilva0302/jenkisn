@@ -237,7 +237,7 @@ public class FormPage {
      */
     public Map<String, Boolean> obtenerEstadoCamposObligatorios() {
         // LinkedHashMap conserva el orden de inserción para mostrar los campos en ese mismo orden.
-        Map<String, Boolean> estadoFCampos = new LinkedHashMap<>();
+        Map<String, Boolean> estadoCampos = new LinkedHashMap<>();
         // Permite consultar con JavaScript las reglas HTML de validez de cada campo.
         JavascriptExecutor js = (JavascriptExecutor) driver;
 
