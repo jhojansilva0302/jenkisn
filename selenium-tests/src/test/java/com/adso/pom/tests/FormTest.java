@@ -127,7 +127,7 @@ public class FormTest {
         // Muestra en la terminal el texto de confirmación encontrado.
         System.out.println(">> Mensaje de confirmación: \"" + mensajeObtenido + "\"");
         // Compara el texto real con el mensaje esperado y falla si no coinciden.
-        assertEquals("palabra_inexistente", mensajeObtenido,
+        assertEquals("Thanks for submitting the form", mensajeObtenido,
                 // Explica el fallo si el modal tiene un título diferente al esperado.
                 "LA PRUEBA FALLÓ: El título del modal de confirmación no fue el esperado.");
 
